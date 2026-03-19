@@ -31,6 +31,7 @@ param (
 		"hrmstipl.exe",
 		"PresentationLauncher.exe",
 		"WinSCP.exe"
+		"CrisSigner.exe"
     ),
 	
 	[string[]]$WhitelistedMsiNames = @(
